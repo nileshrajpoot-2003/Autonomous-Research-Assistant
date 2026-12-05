@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0 10 3.5 0 7" fill="#0f172a" />
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#ffffff" />
+  
+  
+  <g>
+    <text x="300" y="70" text-anchor="middle" font-size="18" fill="#0f172a" font-family="sans-serif">Stateless / single-turn</text>
+    <rect x="100" y="180" width="160" height="50" fill="#f8fafc" stroke="#0f172a" stroke-width="2" />
+    <text x="180" y="212" text-anchor="middle" font-size="14" fill="#0f172a" font-family="sans-serif">User prompt</text>
+    <rect x="290" y="180" width="100" height="50" fill="#f8fafc" stroke="#0f172a" stroke-width="2" />
+    <text x="340" y="212" text-anchor="middle" font-size="14" fill="#0f172a" font-family="sans-serif">LLM</text>
+    <rect x="420" y="180" width="160" height="50" fill="#f8fafc" stroke="#0f172a" stroke-width="2" />
+    <text x="500" y="212" text-anchor="middle" font-size="14" fill="#0f172a" font-family="sans-serif">Response</text>
+    <line x1="260" y1="205" x2="290" y2="205" stroke="#64748b" stroke-width="2" marker-end="url(#arr)" />
+    <line x1="390" y1="205" x2="420" y2="205" stroke="#64748b" stroke-width="2" marker-end="url(#arr)" />
+  </g>
+  
+  
+  <g>
+    <text x="900" y="70" text-anchor="middle" font-size="18" fill="#0f172a" font-family="sans-serif">Stateful / multi-step</text>
+    
+    <rect x="820" y="140" width="160" height="60" fill="#f8fafc" stroke="#2563eb" stroke-width="2" rx="8" />
+    <text x="900" y="172" text-anchor="middle" font-size="14" fill="#0f172a" font-family="sans-serif">Observe</text>
+    
+    <rect x="1020" y="260" width="160" height="60" fill="#f8fafc" stroke="#2563eb" stroke-width="2" rx="8" />
+    <text x="1100" y="292" text-anchor="middle" font-size="14" fill="#0f172a" font-family="sans-serif">Plan</text>
+    
+    <rect x="820" y="380" width="160" height="60" fill="#f8fafc" stroke="#2563eb" stroke-width="2" rx="8" />
+    <text x="900" y="412" text-anchor="middle" font-size="14" fill="#0f172a" font-family="sans-serif">Act</text>
+    
+    <line x1="970" y1="200" x2="1020" y2="260" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)" />
+    <line x1="1100" y1="320" x2="980" y2="380" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)" />
+    <line x1="820" y1="410" x2="820" y2="200" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)" />
+    
+    <rect x="1020" y="60" width="160" height="60" fill="#f8fafc" stroke="#059669" stroke-width="2" rx="8" />
+    <text x="1100" y="92" text-anchor="middle" font-size="14" fill="#0f172a" font-family="sans-serif">Tool use</text>
+    <line x1="1100" y1="120" x2="1100" y2="260" stroke="#059669" stroke-width="2" marker-end="url(#arr)" />
+    
+    <rect x="620" y="380" width="160" height="60" fill="#f8fafc" stroke="#059669" stroke-width="2" rx="8" />
+    <text x="700" y="412" text-anchor="middle" font-size="14" fill="#0f172a" font-family="sans-serif">Memory</text>
+    <line x1="780" y1="410" x2="820" y2="410" stroke="#059669" stroke-width="2" marker-end="url(#arr)" />
+  </g>
+</svg>

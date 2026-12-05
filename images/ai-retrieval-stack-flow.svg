@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <ns0:defs>
+    <ns0:marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <ns0:polygon points="0 0, 10 3.5, 0 7" fill="#333333" />
+    </ns0:marker>
+  </ns0:defs>
+
+  <ns0:rect x="80" y="288" width="200" height="100" fill="#ffffff" stroke="#333333" stroke-width="1" />
+  <ns0:text x="180" y="330" font-family="monospace" font-size="14" fill="#111111" text-anchor="middle">Embedding Model</ns0:text>
+  <ns0:text x="180" y="410" font-family="monospace" font-size="12" fill="#555555" text-anchor="middle">turns raw input into vectors</ns0:text>
+
+  <ns0:line x1="280" y1="338" x2="340" y2="338" stroke="#333333" stroke-width="2" marker-end="url(#arrow)" />
+
+  <ns0:rect x="340" y="288" width="200" height="100" fill="#ffffff" stroke="#333333" stroke-width="1" />
+  <ns0:text x="440" y="330" font-family="monospace" font-size="14" fill="#111111" text-anchor="middle">Vector Store</ns0:text>
+  <ns0:text x="440" y="410" font-family="monospace" font-size="12" fill="#555555" text-anchor="middle">persists and indexes vectors</ns0:text>
+
+  <ns0:line x1="540" y1="338" x2="600" y2="338" stroke="#333333" stroke-width="2" marker-end="url(#arrow)" />
+
+  <ns0:rect x="600" y="288" width="200" height="100" fill="#ffffff" stroke="#333333" stroke-width="1" />
+  <ns0:text x="700" y="330" font-family="monospace" font-size="14" fill="#111111" text-anchor="middle">Retrieval (top-k ANN)</ns0:text>
+  <ns0:text x="700" y="410" font-family="monospace" font-size="12" fill="#555555" text-anchor="middle">returns nearest neighbors</ns0:text>
+
+  <ns0:line x1="800" y1="338" x2="860" y2="338" stroke="#333333" stroke-width="2" marker-end="url(#arrow)" />
+
+  <ns0:rect x="860" y="288" width="200" height="100" fill="#ffffff" stroke="#333333" stroke-width="1" />
+  <ns0:text x="960" y="330" font-family="monospace" font-size="14" fill="#111111" text-anchor="middle">LLM Prompt / Context</ns0:text>
+  <ns0:text x="960" y="410" font-family="monospace" font-size="12" fill="#555555" text-anchor="middle">injects grounding material</ns0:text>
+</ns0:svg>

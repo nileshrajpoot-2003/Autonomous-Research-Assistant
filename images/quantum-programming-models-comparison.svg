@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#ffffff" />
+
+  <text x="600" y="32" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" font-weight="bold">Quantum Computing Paradigms Comparison</text>
+
+  
+  <rect x="200" y="60" width="320" height="52" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="520" y="60" width="320" height="52" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="840" y="60" width="320" height="52" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="1" />
+
+  <text x="360" y="86" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#111827" font-weight="600">Gate-Based</text>
+  <text x="680" y="86" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#111827" font-weight="600">Annealing</text>
+  <text x="1000" y="86" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#111827" font-weight="600">Variational</text>
+
+  
+  <rect x="40" y="112" width="160" height="130" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="40" y="242" width="160" height="130" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="40" y="372" width="160" height="130" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="40" y="502" width="160" height="130" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1" />
+
+  <text x="120" y="177" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#374151">Abstraction</text>
+  <text x="120" y="307" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#374151">Best For</text>
+  <text x="120" y="437" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#374151">Example Hardware</text>
+  <text x="120" y="567" text-anchor="middle" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#374151">Code Pattern</text>
+
+  
+  <rect x="200" y="112" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="200" y="242" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="200" y="372" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="200" y="502" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+
+  
+  <rect x="520" y="112" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="520" y="242" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="520" y="372" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="520" y="502" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+
+  
+  <rect x="840" y="112" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="840" y="242" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="840" y="372" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+  <rect x="840" y="502" width="320" height="130" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+
+  
+  <rect x="220" y="166" width="12" height="12" rx="3" fill="#6b7280" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#6b7280" transform="translate(240,172)" />
+  <text x="262" y="177" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">circuits</text>
+
+  <rect x="540" y="166" width="12" height="12" rx="3" fill="#6b7280" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#6b7280" transform="translate(560,172)" />
+  <text x="582" y="177" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">Ising optimization</text>
+
+  <rect x="860" y="166" width="12" height="12" rx="3" fill="#6b7280" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#6b7280" transform="translate(880,172)" />
+  <text x="902" y="177" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">parameterized ansatz</text>
+
+  
+  <rect x="220" y="296" width="12" height="12" rx="3" fill="#2563eb" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#2563eb" transform="translate(240,302)" />
+  <text x="262" y="307" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">general algorithms</text>
+
+  <rect x="540" y="296" width="12" height="12" rx="3" fill="#2563eb" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#2563eb" transform="translate(560,302)" />
+  <text x="582" y="307" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">combinatorial optimization</text>
+
+  <rect x="860" y="296" width="12" height="12" rx="3" fill="#2563eb" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#2563eb" transform="translate(880,302)" />
+  <text x="902" y="307" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">chemistry and ML</text>
+
+  
+  <rect x="220" y="426" width="12" height="12" rx="3" fill="#059669" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#059669" transform="translate(240,432)" />
+  <text x="262" y="437" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">superconducting</text>
+
+  <rect x="540" y="426" width="12" height="12" rx="3" fill="#059669" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#059669" transform="translate(560,432)" />
+  <text x="582" y="437" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">quantum annealers</text>
+
+  <rect x="860" y="426" width="12" height="12" rx="3" fill="#059669" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#059669" transform="translate(880,432)" />
+  <text x="902" y="437" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">superconducting or trapped ion</text>
+
+  
+  <rect x="220" y="556" width="12" height="12" rx="3" fill="#d97706" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#d97706" transform="translate(240,562)" />
+  <text x="262" y="567" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">Qiskit Circuit</text>
+
+  <rect x="540" y="556" width="12" height="12" rx="3" fill="#d97706" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#d97706" transform="translate(560,562)" />
+  <text x="582" y="567" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">dwave BinaryQuadraticModel</text>
+
+  <rect x="860" y="556" width="12" height="12" rx="3" fill="#d97706" />
+  <path d="M0,0 L10,5 L10,-5 Z" fill="#d97706" transform="translate(880,562)" />
+  <text x="902" y="567" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">Qiskit VQE</text>
+</svg>
